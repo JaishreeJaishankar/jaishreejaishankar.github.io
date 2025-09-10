@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jaishree Jaishankar — Cloud Security & AI/ML</title>
+  <meta name="description" content="Senior Cloud Security & AI/ML Engineer. Educator at Sheridan College. Building automation for cloud security with AI/ML."/>
+  <meta property="og:title" content="Jaishree Jaishankar — Cloud Security & AI/ML"/>
+  <meta property="og:description" content="Senior Cloud Security & AI/ML Engineer. Educator at Sheridan College. Building automation for cloud security with AI/ML."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:image" content=""/>
+  <meta name="theme-color" content="#0f172a"/>
+  <style>
+    :root{
+      --bg:#0b1220; /* deep slate */
+      --bg-soft:#0f172a;
+      --text:#e5e7eb;
+      --muted:#94a3b8;
+      --accent:#60a5fa; /* blue-400 */
+      --chip:#1f2937;
+      --card:#111827;
+      --border:#1f2a44;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1000px;margin:0 auto;padding:28px 20px 80px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0 28px;border-bottom:1px solid var(--border)}
+    .brand h1{margin:0;font-size:28px;letter-spacing:.3px}
+    .subtitle{color:var(--muted);margin-top:4px;font-size:15px}
+    .links a{margin-left:14px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;margin:26px 0 10px}
+    .hero .tagline{font-size:22px;color:#cbd5e1}
+    .pillbar{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .pill{background:var(--chip);color:#cbd5e1;border:1px solid var(--border);padding:6px 10px;border-radius:999px;font-size:13px}
+    .cta{display:flex;gap:12px;margin-top:18px}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;font-weight:700;border:1px solid var(--border);background:#0c1529;color:#e6edf6}
+    .btn.primary{background:linear-gradient(135deg,#2563eb,#06b6d4);border:none}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
+    .card h3{margin:0 0 8px}
+    section{margin:32px 0}
+    h2{font-size:20px;margin:0 0 12px}
+    .item{margin:12px 0}
+    .role{display:flex;justify-content:space-between;gap:12px}
+    .muted{color:var(--muted)}
+    ul{margin:8px 0 0 18px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .chip{padding:6px 10px;background:var(--chip);border:1px solid var(--border);border-radius:999px;font-size:12px;color:#cbd5e1}
+    footer{margin-top:40px;color:var(--muted);font-size:14px}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid,.two-col{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>Jaishree Jaishankar</h1>
+        <div class="subtitle">Senior Cloud Security & AI/ML Engineer · Educator @ Sheridan College</div>
+      </div>
+      <nav class="links">
+        <a href="mailto:jaishreejaishankar2202@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/jaishreejaishankar" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/JaishreeJaishankar" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="tagline">Building automation for cloud security with AI/ML. Passionate about secure-by-default systems and mentoring the next generation.
+        </div>
+        <div class="pillbar">
+          <span class="pill">AWS • Azure • Terraform • Kubernetes</span>
+          <span class="pill">Python • FastAPI • CI/CD</span>
+          <span class="pill">Generative AI • Data Intelligence</span>
+          <span class="pill">Teaching • Curriculum Design</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#experience">Experience</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>At a glance</h3>
+        <ul>
+          <li>7+ years across cloud security, DevSecOps, and applied ML</li>
+          <li>Educator: Python for Cloud Security & Identity & Access Management</li>
+          <li>RBC Leadership & Quarterly Awards (2024)</li>
+          <li>Skills Ontario 2025 — Judge & Question Paper Curator</li>
+        </ul>
+        <div class="chips">
+          <span class="chip">English</span>
+          <span class="chip">Hindi</span>
+          <span class="chip">Tamil</span>
+          <span class="chip">Telugu</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Highlighted Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Apollo — Azure Policy Automation (GPT-powered)</h3>
+          <p class="muted">Sole developer of a platform that generates & deploys Azure Policies using generative AI; integrated with DevSecOps workflows and CI/CD.</p>
+          <ul>
+            <li>Automates policy authoring/PRs with LLM prompts & templates</li>
+            <li>Stacks: Python, GPT APIs, Azure Policy, GitHub Actions, Terraform</li>
+            <li>Impact: Shorter policy lifecycle, improved compliance coverage</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Orion — AWS Secrets Detection</h3>
+          <p class="muted">Operationalized an enterprise secrets detection platform to proactively find credentials across repos and runtime environments.</p>
+          <ul>
+            <li>Hybrid detection: heuristics + pattern scanning</li>
+            <li>Impact: Reduced exposure, shifted posture from reactive → proactive</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Firewall Analyzer — Data Intelligence</h3>
+          <p class="muted">Optimized firewall rules via traffic analysis from ElasticSearch/Kibana and CIDR aggregation strategies.</p>
+          <ul>
+            <li>Analyzed 3 months of traffic; proposed tighter rule sets</li>
+            <li>Validation dashboards: before/after coverage and deltas</li>
+            <li>Stacks: Python, Pandas, netaddr, ElasticSearch, Kibana</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Teaching: Python for Cloud Security & IAM</h3>
+          <p class="muted">Designed and taught two industry-aligned courses at Sheridan College.</p>
+          <ul>
+            <li>Hands-on FastAPI project, logging, testing, SQLite</li>
+            <li>IAM course: AWS IAM, SCPs, policy evaluation logic</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="item">
+        <div class="role"><strong>Senior Cloud Security & AI/ML Engineer — RBC</strong> <span class="muted">Jan 2024 – Present · Toronto</span></div>
+        <ul>
+          <li>Built AI-enabled automation (Apollo) and enterprise detection systems (Orion)</li>
+          <li>Embedded automation/AI into IT Risk practices and workflows</li>
+          <li>Delivered data-intelligence solution for firewall rule optimization</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="role"><strong>Cloud Developer — RBC</strong> <span class="muted">May 2023 – Jan 2024 · Toronto</span></div>
+        <ul>
+          <li>Engineered AWS Config rules and compliance automation</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="role"><strong>Part-Time Professor — Sheridan College</strong> <span class="muted">Jan 2024 – Present · Toronto</span></div>
+        <ul>
+          <li>Course author & instructor: Python for Cloud Security, Identity & Access Management</li>
+          <li>Integrated secure coding and DevSecOps practices into curricula</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="role"><strong>Member Technical Staff (ML) — Zoho</strong> <span class="muted">Jun 2018 – Jul 2022 · Chennai</span></div>
+        <ul>
+          <li>Face Analytics (detection, landmarks, embeddings) used by 100+ orgs</li>
+          <li>Document layout analysis; handwriting vs print classification</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="two-col" id="education">
+      <div>
+        <h2>Education</h2>
+        <ul>
+          <li><strong>M.Sc., Computer Science</strong> — Liverpool John Moores University (2022–2023)
+            <br/><span class="muted">Thesis: SRMobileUNetGAN — Lightweight GAN for Image Super-Resolution</span>
+          </li>
+          <li><strong>Grad. Cert., Cloud Architecture & Administration</strong> — Seneca College (2022–2023)</li>
+          <li><strong>PG Diploma, Software Development</strong> — IIIT Bangalore (2020–2021)</li>
+          <li><strong>M.A., Sociology</strong> — IGNOU (2018–2021)</li>
+          <li><strong>B.Tech, ECE</strong> — K L University (2014–2018)</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Certifications</h2>
+        <ul>
+          <li>AWS Solutions Architect – Associate (2024)</li>
+          <li>AWS AI Practitioner (2024)</li>
+          <li>AWS Cloud Practitioner (2023)</li>
+          <li>HashiCorp Terraform Associate (2024)</li>
+          <li>Microsoft Azure Fundamentals – AZ‑900 (2023)</li>
+        </ul>
+        <h2>Honours & Service</h2>
+        <ul>
+          <li>Skills Ontario 2025 — Judge & Question Paper Curator</li>
+          <li>RBC Leadership Award (2024); RBC Quarterly Individual Award (2024)</li>
+          <li>Women in GS & Women in CTO — Communications Lead</li>
+          <li>Swecha Executive Council; Mentor — Seneca Cloud Club</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Toronto, Canada · <a href="mailto:jaishreejaishankar2202@gmail.com">jaishreejaishankar2202@gmail.com</a> · <a href="tel:+17827781097">+1 (782) 778 1097</a></p>
+      <p>Profiles: <a href="https://www.linkedin.com/in/jaishreejaishankar" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/JaishreeJaishankar" target="_blank" rel="noopener">GitHub</a></p>
+      <p class="muted">Tip: Add a <code>resume.pdf</code> to your repo and link it here once uploaded.</p>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Jaishree Jaishankar — Built for GitHub Pages. Theme: dark slate.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- JSON-LD for Person schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jaishree Jaishankar",
+    "jobTitle": "Senior Cloud Security & AI/ML Engineer",
+    "address": {"@type": "PostalAddress", "addressLocality": "Toronto", "addressCountry": "Canada"},
+    "email": "mailto:jaishreejaishankar2202@gmail.com",
+    "telephone": "+1-782-778-1097",
+    "sameAs": [
+      "https://www.linkedin.com/in/jaishreejaishankar",
+      "https://github.com/JaishreeJaishankar"
+    ]
+  }
+  </script>
+</body>
+</html>
